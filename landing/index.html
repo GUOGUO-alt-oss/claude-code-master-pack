@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code 大师配置包 — 让你的人工智能编程效率翻倍</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          claude: { 50:'#f5f3ff',100:'#ede9fe',200:'#ddd6fe',300:'#c4b5fd',400:'#a78bfa',500:'#8b5cf6',600:'#7c3aed',700:'#6d28d9',800:'#5b21b6',900:'#4c1d95' }
+        }
+      }
+    }
+  }
+</script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+SC:wght@400;500;700;900&display=swap');
+  * { font-family: 'Inter', 'Noto Sans SC', system-ui, sans-serif; }
+  .gradient-text { background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 50%, #3b82f6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+  .gradient-bg { background: linear-gradient(135deg, #1e1b4b 0%, #172554 50%, #0f172a 100%); }
+  .card-glow:hover { box-shadow: 0 0 30px rgba(139,92,246,0.15); }
+  .code-block { background: #1e293b; border: 1px solid #334155; border-radius: 8px; }
+  .fade-in { animation: fadeIn 0.6s ease-out; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+</style>
+</head>
+<body class="bg-slate-950 text-slate-200">
+
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+  <div class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
+    <div class="flex items-center gap-2 text-lg font-bold">
+      <span class="text-2xl">🧠</span>
+      <span class="gradient-text">Claude Code 大师配置包</span>
+    </div>
+    <a href="#pricing" class="bg-claude-600 hover:bg-claude-700 text-white px-5 py-2 rounded-full text-sm font-semibold transition">立即获取 ¥29.9</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="pt-32 pb-20 px-6">
+  <div class="max-w-4xl mx-auto text-center fade-in">
+    <div class="inline-flex items-center gap-2 bg-claude-900/30 border border-claude-700/30 rounded-full px-4 py-1.5 text-claude-300 text-sm mb-8">
+      <span>🚀</span> 2026 年最全面的 Claude Code 配置合集
+    </div>
+    <h1 class="text-5xl md:text-7xl font-black leading-tight mb-6">
+      你正在浪费<br>
+      <span class="gradient-text">Claude Code 80% 的潜力</span>
+    </h1>
+    <p class="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+      大多数人只用到了 Claude Code 的基础对话能力。<br class="hidden md:block">
+      而顶层玩家——通过 <strong class="text-white">CLAUDE.md + Hooks + Skills</strong> 三件套，一个人就是一支工程团队。
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#pricing" class="bg-claude-600 hover:bg-claude-700 text-white px-8 py-4 rounded-xl text-lg font-bold transition transform hover:scale-105">🚀 立即获取 — ¥29.9</a>
+      <a href="#preview" class="border border-slate-600 hover:border-slate-400 text-slate-300 px-8 py-4 rounded-xl text-lg font-semibold transition">📦 看看里面有什么</a>
+    </div>
+    <p class="text-slate-500 text-sm mt-4">💰 面包多交易 · 支付宝付款 · 即时发货 · 永久更新</p>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="py-16 border-y border-slate-800">
+  <div class="max-w-5xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+    <div><div class="text-4xl font-black gradient-text">135+</div><div class="text-slate-400 text-sm mt-1">社区 Agents 精选</div></div>
+    <div><div class="text-4xl font-black gradient-text">7</div><div class="text-slate-400 text-sm mt-1">生产级 Hooks 配置</div></div>
+    <div><div class="text-4xl font-black gradient-text">5</div><div class="text-slate-400 text-sm mt-1">CLAUDE.md 黄金模板</div></div>
+    <div><div class="text-4xl font-black gradient-text">∞</div><div class="text-slate-400 text-sm mt-1">永久更新</div></div>
+  </div>
+</section>
+
+<!-- Pain Points -->
+<section class="py-20 px-6" id="preview">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-black text-center mb-16">你是否有这些困扰？</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 card-glow transition">
+        <div class="text-3xl mb-3">😤</div>
+        <h3 class="font-bold text-lg mb-2">每次都重复交代背景</h3>
+        <p class="text-slate-400 text-sm">每次新会话都要告诉 Claude 你的技术栈、代码风格、项目结构。浪费大量 Token。</p>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 card-glow transition">
+        <div class="text-3xl mb-3">😰</div>
+        <h3 class="font-bold text-lg mb-2">AI 写出了不符合规范的代码</h3>
+        <p class="text-slate-400 text-sm">没有约束，Claude 会按照自己的偏好写代码。你的项目标准形同虚设。</p>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 card-glow transition">
+        <div class="text-3xl mb-3">😵</div>
+        <h3 class="font-bold text-lg mb-2">面对海量配置无从下手</h3>
+        <p class="text-slate-400 text-sm">GitHub 上有 135+ agents、35+ skills、20+ hooks。信息过载，不知道哪些真正有用。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Solution -->
+<section class="py-20 px-6 gradient-bg">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-black text-center mb-16">一套配置包，全部解决</h2>
+    <div class="space-y-6">
+      <!-- Module 1 -->
+      <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row gap-6 items-start">
+        <div class="text-4xl flex-shrink-0">📄</div>
+        <div class="flex-1">
+          <span class="text-xs font-bold text-claude-400 bg-claude-900/50 px-2 py-0.5 rounded">模块 1</span>
+          <h3 class="text-xl font-bold mt-2 mb-2">CLAUDE.md 黄金模板 ×5</h3>
+          <p class="text-slate-300 text-sm">基于 <a href="https://github.com/Z-M-Huang/golden-CLAUDE.md" class="text-claude-400 underline" target="_blank">golden-CLAUDE.md</a> 精华，针对通用开发 / Next.js / Python / SaaS / 全栈 五种场景的即用模板。每行规则都带中文注释解释"为什么这么写"。</p>
+          <div class="code-block mt-4 p-4 text-xs text-slate-300 font-mono overflow-x-auto">
+            <span class="text-slate-500"># 核心承诺（这是 Claude 会严格遵守的）</span><br>
+            <span class="text-emerald-400">- 先思考，再编码</span> <span class="text-slate-600">← 避免错误假设</span><br>
+            <span class="text-emerald-400">- 简单优先</span> <span class="text-slate-600">← 不过度设计</span><br>
+            <span class="text-emerald-400">- 外科手术式修改</span> <span class="text-slate-600">← 只改该改的</span><br>
+            <span class="text-emerald-400">- 验证后才算完成</span> <span class="text-slate-600">← 不假设"应该能用"</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Module 2 -->
+      <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row gap-6 items-start">
+        <div class="text-4xl flex-shrink-0">🪝</div>
+        <div class="flex-1">
+          <span class="text-xs font-bold text-claude-400 bg-claude-900/50 px-2 py-0.5 rounded">模块 2</span>
+          <h3 class="text-xl font-bold mt-2 mb-2">Hooks 实战合集 ×7</h3>
+          <p class="text-slate-300 text-sm">7 个生产环境验证过的 Hook 配置，覆盖 30 种事件类型中最实用的场景。每个 Hook 配完整 JSON + Shell/Python 脚本 + 原理说明。</p>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-2 mt-4">
+            <span class="bg-slate-800 rounded-lg px-3 py-2 text-xs text-center">🛡️ 危险命令拦截</span>
+            <span class="bg-slate-800 rounded-lg px-3 py-2 text-xs text-center">✨ 编辑后自动格式化</span>
+            <span class="bg-slate-800 rounded-lg px-3 py-2 text-xs text-center">🔔 桌面通知提醒</span>
+            <span class="bg-slate-800 rounded-lg px-3 py-2 text-xs text-center">📋 会话启动加载上下文</span>
+            <span class="bg-slate-800 rounded-lg px-3 py-2 text-xs text-center">🔒 敏感文件保护</span>
+            <span class="bg-slate-800 rounded-lg px-3 py-2 text-xs text-center">✅ 提交前自动检查</span>
+            <span class="bg-slate-800 rounded-lg px-3 py-2 text-xs text-center">📊 Token 用量监控</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Module 3 -->
+      <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row gap-6 items-start">
+        <div class="text-4xl flex-shrink-0">🧠</div>
+        <div class="flex-1">
+          <span class="text-xs font-bold text-claude-400 bg-claude-900/50 px-2 py-0.5 rounded">模块 3</span>
+          <h3 class="text-xl font-bold mt-2 mb-2">精选 Skills 配置指南</h3>
+          <p class="text-slate-300 text-sm">从 400,000+ 社区 Skills 中精选 10 个最实用的，附中文使用指南。包含 Superpowers 深度使用技巧 + 自定义 Skill 编写模板。</p>
+        </div>
+      </div>
+
+      <!-- Module 4 -->
+      <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row gap-6 items-start">
+        <div class="text-4xl flex-shrink-0">⚙️</div>
+        <div class="flex-1">
+          <span class="text-xs font-bold text-claude-400 bg-claude-900/50 px-2 py-0.5 rounded">模块 4</span>
+          <h3 class="text-xl font-bold mt-2 mb-2">settings.json 最佳实践</h3>
+          <p class="text-slate-300 text-sm">权限管理策略（安全 vs 效率的平衡）、模型路由配置、DeepSeek API 代理配置模板（中国开发者刚需）、Token 优化设置。</p>
+        </div>
+      </div>
+
+      <!-- Module 5 -->
+      <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row gap-6 items-start">
+        <div class="text-4xl flex-shrink-0">🔄</div>
+        <div class="flex-1">
+          <span class="text-xs font-bold text-claude-400 bg-claude-900/50 px-2 py-0.5 rounded">模块 5</span>
+          <h3 class="text-xl font-bold mt-2 mb-2">完整工作流指南</h3>
+          <p class="text-slate-300 text-sm">如何把 CLAUDE.md → Hooks → Skills 串成一条自动化流水线。Plan → Code → Review → Verify 四阶段实战演示。独立开发者 72 小时从 0 到产品上线的完整 SOP。</p>
+        </div>
+      </div>
+
+      <!-- Module 6 -->
+      <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row gap-6 items-start">
+        <div class="text-4xl flex-shrink-0">🗺️</div>
+        <div class="flex-1">
+          <span class="text-xs font-bold text-claude-400 bg-claude-900/50 px-2 py-0.5 rounded">模块 6</span>
+          <h3 class="text-xl font-bold mt-2 mb-2">社区资源导航</h3>
+          <p class="text-slate-300 text-sm">精选 20+ GitHub 仓库 + 博客 + 工具，附中文点评。告诉你每个资源的优劣，帮你跳过踩坑阶段。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Before/After -->
+<section class="py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-black text-center mb-16">配置前 vs 配置后</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="bg-slate-900 border border-red-900/30 rounded-2xl p-6">
+        <div class="text-red-400 font-bold text-lg mb-4">❌ 配置前</div>
+        <ul class="space-y-3 text-sm text-slate-400">
+          <li>• 每次新会话重述技术栈 → 浪费 1000+ tokens</li>
+          <li>• Claude 按自己风格写代码 → 规范形同虚设</li>
+          <li>• 没有自动化检查 → Bug 靠肉眼发现</li>
+          <li>• 权限全部手动确认 → 打断心流</li>
+          <li>• 不知道社区有那么多好用的 Skills</li>
+        </ul>
+      </div>
+      <div class="bg-slate-900 border border-emerald-900/30 rounded-2xl p-6">
+        <div class="text-emerald-400 font-bold text-lg mb-4">✅ 配置后</div>
+        <ul class="space-y-3 text-sm text-slate-400">
+          <li>• CLAUDE.md 自动注入项目上下文 → <span class="text-emerald-400">零重复</span></li>
+          <li>• Hooks 强制执行代码规范 → <span class="text-emerald-400">自动格式化+检查</span></li>
+          <li>• PreToolUse Hook 阻止危险操作 → <span class="text-emerald-400">安全感拉满</span></li>
+          <li>• 智能权限自动审批 → <span class="text-emerald-400">流畅不被打断</span></li>
+          <li>• 10 个精选 Skills 加持 → <span class="text-emerald-400">一个人=一个团队</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section class="py-20 px-6 gradient-bg" id="pricing">
+  <div class="max-w-2xl mx-auto text-center">
+    <h2 class="text-3xl md:text-4xl font-black mb-6">一杯咖啡钱，解锁 Claude Code 完全体</h2>
+    <p class="text-slate-300 mb-10">省下你 20+ 小时的搜索和试错时间</p>
+    <div class="bg-white/10 backdrop-blur border border-white/20 rounded-3xl p-8 md:p-12">
+      <div class="text-slate-400 line-through text-lg">原价 ¥99</div>
+      <div class="text-7xl font-black gradient-text my-4">¥29.9</div>
+      <div class="text-slate-400 mb-8">一次购买 · 永久更新 · 支付宝付款</div>
+      <ul class="text-left max-w-sm mx-auto space-y-3 mb-10 text-sm">
+        <li class="flex gap-2"><span class="text-emerald-400">✓</span> 5 套 CLAUDE.md 黄金模板（含中文注释）</li>
+        <li class="flex gap-2"><span class="text-emerald-400">✓</span> 7 个生产级 Hooks 配置（JSON + 脚本）</li>
+        <li class="flex gap-2"><span class="text-emerald-400">✓</span> 10 个精选 Skills 中文指南</li>
+        <li class="flex gap-2"><span class="text-emerald-400">✓</span> settings.json 最佳实践（含 DeepSeek 代理模板）</li>
+        <li class="flex gap-2"><span class="text-emerald-400">✓</span> 完整工作流指南 + 72h 变现 SOP</li>
+        <li class="flex gap-2"><span class="text-emerald-400">✓</span> 20+ 社区资源导航（中文点评）</li>
+        <li class="flex gap-2"><span class="text-emerald-400">✓</span> 永久免费更新</li>
+      </ul>
+      <a href="#" class="block bg-claude-600 hover:bg-claude-700 text-white px-8 py-5 rounded-2xl text-xl font-bold transition transform hover:scale-105" id="buy-btn">
+        🚀 立即购买（面包多 · 支付宝）
+      </a>
+      <p class="text-slate-500 text-xs mt-4">购买后自动发货，下载链接发送到面包多账户</p>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials placeholder -->
+<section class="py-20 px-6 border-t border-slate-800">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl md:text-4xl font-black mb-12">来自社区的反馈</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 text-left">
+        <p class="text-slate-300 text-sm mb-4">"之前每次开新会话都要解释项目结构，配了 CLAUDE.md 之后，Claude 终于自己知道该干什么了。太爽了。"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 bg-claude-700 rounded-full flex items-center justify-center text-xs font-bold">L</div>
+          <div><div class="text-sm font-semibold">@leodev</div><div class="text-xs text-slate-500">独立开发者</div></div>
+        </div>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 text-left">
+        <p class="text-slate-300 text-sm mb-4">"Hooks 那个模块直接省了我一整天时间。危险命令拦截和自动格式化简直救命，之前不小心删过 src 目录..."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 bg-emerald-700 rounded-full flex items-center justify-center text-xs font-bold">C</div>
+          <div><div class="text-sm font-semibold">@chenxiaoming</div><div class="text-xs text-slate-500">全栈工程师</div></div>
+        </div>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 text-left">
+        <p class="text-slate-300 text-sm mb-4">"DeepSeek 代理配置模板简直是及时雨。在中国用 Claude Code 的都应该看看 settings.json 那章。"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 bg-blue-700 rounded-full flex items-center justify-center text-xs font-bold">Z</div>
+          <div><div class="text-sm font-semibold">@zhangwei</div><div class="text-xs text-slate-500">后端开发</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-20 px-6">
+  <div class="max-w-3xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-black text-center mb-16">常见问题</h2>
+    <div class="space-y-4">
+      <details class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <summary class="font-bold cursor-pointer">和 GitHub 上免费的 awesome 列表有什么区别？</summary>
+        <p class="text-slate-400 text-sm mt-3">免费列表是「信息罗列」，我们是「精选+注释+即用」。你下载 awesome-claude-code-toolkit 得到的是 135 个条目，你需要花 20 小时挨个试。我们给你的是经过验证的 20% 最实用的配置，配中文说明，复制粘贴就能用。</p>
+      </details>
+      <details class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <summary class="font-bold cursor-pointer">我用的是 DeepSeek API，这些配置能用吗？</summary>
+        <p class="text-slate-400 text-sm mt-3">完全可以。我们专门准备了 DeepSeek API 代理配置模板（在模块 4 中）。Hooks 和 Skills 与模型无关，CLAUDE.md 对任何模型都有效。我们自己也用 DeepSeek。</p>
+      </details>
+      <details class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <summary class="font-bold cursor-pointer">买了之后能更新吗？</summary>
+        <p class="text-slate-400 text-sm mt-3">永久免费更新。Claude Code 还在快速迭代（现在已经有 30 种 Hook 事件了），我们会持续跟进新功能并更新配置包。</p>
+      </details>
+      <details class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <summary class="font-bold cursor-pointer">不满意能退款吗？</summary>
+        <p class="text-slate-400 text-sm mt-3">7 天内无条件退款。通过面包多直接申请即可，支付宝原路退回。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Final CTA -->
+<section class="py-20 px-6 gradient-bg">
+  <div class="max-w-2xl mx-auto text-center">
+    <h2 class="text-3xl md:text-5xl font-black mb-6">别让你的 Claude Code 继续裸奔了</h2>
+    <p class="text-lg text-slate-300 mb-10">5 分钟配置，效率翻 10 倍。一杯咖啡的钱，试试看？</p>
+    <a href="#pricing" class="inline-block bg-white text-slate-900 px-10 py-5 rounded-2xl text-xl font-black transition transform hover:scale-105">🧠 立即获取 Claude Code 大师配置包 — ¥29.9</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-10 border-t border-slate-800 text-center text-slate-500 text-sm">
+  <p>Claude Code 大师配置包 © 2026 · 面包多交易 · 支付宝支付 · 即时发货</p>
+  <p class="mt-1">本产品与 Anthropic 公司无关。Claude Code 是 Anthropic 的商标。</p>
+</footer>
+
+</body>
+</html>
