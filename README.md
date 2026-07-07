@@ -1,6 +1,6 @@
 # Claude Code 大师配置包 — 免费样品
 
-> 🧠 完整版（6 模块，¥29.9）→ [面包多购买](https://mbd.pub) · [Landing Page](https://guoguo-alt-oss.github.io/claude-code-master-pack)
+> 🧠 完整版（6 模块，¥29.9）→ [面包多购买](https://mbd.pub/o/bread/YZaUkp9uaw==) · [Landing Page](https://guoguo-alt-oss.github.io/claude-code-master-pack/)
 
 ---
 
@@ -8,14 +8,14 @@
 
 本仓库是**免费样品**，包含 6 个模块中的 2 个完整模块：
 
-| 模块 | 免费版 | 完整版 |
-|------|:--:|:--:|
-| 📄 CLAUDE.md 黄金模板 ×5 | 2 套（通用 + Next.js） | 5 套（+Python + SaaS + 全栈） |
-| 🪝 Hooks 实战合集 ×7 | 2 个（危险命令拦截 + 自动格式化） | 7 个（+通知 + 上下文 + 文件保护 + 提交检查 + Token 监控） |
-| 🧠 精选 Skills 指南 | ❌ | ✅ 10 个 Skills 中文评测 |
-| ⚙️ settings.json 最佳实践 | ❌ | ✅ 含 DeepSeek 代理模板 |
-| 🔄 完整工作流指南 | ❌ | ✅ 三件套协同 + 72h 变现 SOP |
-| 🗺️ 社区资源导航 | ❌ | ✅ 20+ 资源中文点评 |
+| 模块                      |              免费版               |                          完整版                           |
+| ------------------------- | :-------------------------------: | :-------------------------------------------------------: |
+| 📄 CLAUDE.md 黄金模板 ×5  |      2 套（通用 + Next.js）       |               5 套（+Python + SaaS + 全栈）               |
+| 🪝 Hooks 实战合集 ×7      | 2 个（危险命令拦截 + 自动格式化） | 7 个（+通知 + 上下文 + 文件保护 + 提交检查 + Token 监控） |
+| 🧠 精选 Skills 指南       |                ❌                 |                 ✅ 10 个 Skills 中文评测                  |
+| ⚙️ settings.json 最佳实践 |                ❌                 |                  ✅ 含 DeepSeek 代理模板                  |
+| 🔄 完整工作流指南         |                ❌                 |               ✅ 三件套协同 + 72h 变现 SOP                |
+| 🗺️ 社区资源导航           |                ❌                 |                    ✅ 20+ 资源中文点评                    |
 
 ---
 
@@ -62,6 +62,7 @@
 # CLAUDE.md
 
 ## 技术栈
+
 - Next.js 14+ (App Router)
 - TypeScript (strict mode)
 - TailwindCSS
@@ -77,13 +78,13 @@
 ## 文件组织
 
 src/
-├── app/          # Next.js App Router 页面
-├── components/   # 可复用组件
-│   ├── ui/       # 基础 UI 组件
-│   └── features/ # 业务组件
-├── lib/          # 工具函数、API 客户端
-├── hooks/        # 自定义 Hooks
-└── types/        # 共享类型定义
+├── app/ # Next.js App Router 页面
+├── components/ # 可复用组件
+│ ├── ui/ # 基础 UI 组件
+│ └── features/ # 业务组件
+├── lib/ # 工具函数、API 客户端
+├── hooks/ # 自定义 Hooks
+└── types/ # 共享类型定义
 
 ## 不该做的事
 
@@ -214,6 +215,7 @@ echo '{"decision":"allow"}'
 👉 **[立即购买（面包多 · 支付宝）](https://mbd.pub)**
 
 购买后你将获得：
+
 - ✅ 5 套 CLAUDE.md 黄金模板（含中文注释）
 - ✅ 7 个生产级 Hooks 配置（JSON + 完整脚本）
 - ✅ 10 个精选 Skills 中文指南
